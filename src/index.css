@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;900&family=Reem+Kufi:wght@400;550;700&family=Lateef:wght@400;700&family=Scheherazade+New:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", "Tajawal", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Amiri", Georgia, serif;
+  --font-kufi: "Reem Kufi", serif;
+  --font-ruqaa: "Lateef", serif;
+  --font-naskh: "Scheherazade New", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-gold-50: #fefcf0;
+  --color-gold-100: #fdf5d1;
+  --color-gold-200: #fbea9d;
+  --color-gold-300: #f8db5d;
+  --color-gold-400: #f4ca2e;
+  --color-gold-500: #cca012;
+  --color-gold-600: #aa7d0b;
+  --color-gold-700: #885c07;
+  --color-gold-800: #6d470a;
+  --color-gold-900: #59390a;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #090d16; /* Premium dark obsidian background */
+  color: #f1f5f9; /* Slate-100 text for superior contrast */
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0f19;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Arabesque Decorative Delimiter Style */
+.arabesque-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+}
+.arabesque-divider::before,
+.arabesque-divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px dashed #06b6d4; /* Neon cyan dashed border */
+  margin: 0 1rem;
+  opacity: 0.3;
+}
+.arabesque-flower {
+  color: #06b6d4; /* Neon cyan active accent */
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  text-shadow: 0 0 10px rgba(6, 182, 212, 0.4);
+}
+
+
+/* ==========================================================================
+   GLOBAL DARK THEME OVERRIDES FOR PRESTIGE MODERN LOOK
+   ========================================================================== */
+
+/* Dark Mode Card & Box Defaults */
+.bg-white {
+  background-color: #0e1726 !important; /* Premium dark navy-slate cards */
+  border-color: #1e293b !important;
+}
+
+.bg-slate-50, .bg-stone-50 {
+  background-color: #060a13 !important; /* Ultra-deep obsidian background */
+}
+
+.bg-slate-100, .bg-stone-100 {
+  background-color: #111a2e !important; /* Secondary interactive block */
+}
+
+/* Responsive Highlights */
+.bg-sky-50\/20, .bg-sky-50\/10, .bg-sky-50 {
+  background-color: rgba(6, 182, 212, 0.08) !important;
+}
+
+.bg-amber-50\/45, .bg-amber-50 {
+  background-color: rgba(245, 158, 11, 0.08) !important;
+}
+
+.bg-emerald-50\/20, .bg-emerald-50 {
+  background-color: rgba(16, 185, 129, 0.08) !important;
+}
+
+/* Border Overrides to prevent light-gray lines */
+.border-slate-100, 
+.border-slate-150, 
+.border-slate-200, 
+.border-slate-205, 
+.border-slate-220, 
+.border-slate-300, 
+.border-stone-150, 
+.border-stone-200 {
+  border-color: #1e293b !important;
+}
+
+/* Active Highlight Borders */
+.border-sky-305, .border-sky-400 {
+  border-color: #06b6d4 !important;
+  box-shadow: 0 0 10px rgba(6, 182, 212, 0.15) !important;
+}
+
+/* Text Contrasting System */
+.text-slate-850, 
+.text-slate-800, 
+.text-slate-900, 
+.text-slate-950, 
+.text-stone-850, 
+.text-stone-800, 
+.text-stone-900, 
+.text-slate-700 {
+  color: #f8fafc !important; /* Crisp high-contrast light slate */
+}
+
+.text-slate-650, 
+.text-slate-600, 
+.text-slate-500, 
+.text-stone-600, 
+.text-stone-500 {
+  color: #94a3b8 !important; /* Sleek elegant secondary gray */
+}
+
+.text-slate-400, 
+.text-slate-450, 
+.text-stone-400 {
+  color: #64748b !important; /* Muted gray for metadata */
+}
+
+/* Inputs, Textareas and Dropdown Selection Boxes */
+input, textarea, select {
+  background-color: #070a13 !important;
+  color: #f1f5f9 !important;
+  border-color: #1e293b !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #06b6d4 !important;
+  box-shadow: 0 0 15px rgba(6, 182, 212, 0.25) !important;
+  background-color: #0c1527 !important;
+}
+
+/* Hover effects & animations */
+.hover\:bg-slate-50:hover, .hover\:bg-stone-50:hover {
+  background-color: #111a2e !important;
+}
+
+.hover\:border-sky-300:hover, .hover\:border-sky-350:hover {
+  border-color: #06b6d4 !important;
+}
+
+/* Specific Interactive Overrides */
+.bg-amber-100 {
+  background-color: rgba(245, 158, 11, 0.15) !important;
+  border-color: #f59e0b !important;
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.1) !important;
+}
+
+/* EXCLUDE POETRY BOARD PRESET CUSTOMIZATIONS FOR OPTIMAL CONTRAST */
+#selected-poem-card-frame {
+  background-color: inherit !important;
+  border-color: inherit !important;
+  background-image: radial-gradient(#1e293b 1.2px, transparent 1.2px) !important;
+}
+
+#selected-poem-card-frame h1,
+#selected-poem-card-frame h2,
+#selected-poem-card-frame h3,
+#selected-poem-card-frame p,
+#selected-poem-card-frame span,
+#selected-poem-card-frame div {
+  color: inherit !important;
+}
+
+/* Specific button styles */
+button {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
